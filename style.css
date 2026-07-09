@@ -1,0 +1,20 @@
+/* Styling tambahan untuk menyempurnakan Bootstrap 5 */
+
+body {
+    background-color: #34628f;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(145, 39, 39, 0.15) !important;
+}
+
+/* Memastikan teks smooth scrolling ketika navigasi diklik */
+html {
+    scroll-behavior: smooth;
+}
